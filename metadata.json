@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A refined listening studio and music player with full playback controls, interactive waveform scrubbing, custom playlists, autoplay, and local audio file import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
